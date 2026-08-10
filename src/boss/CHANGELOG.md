@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
-### [1.6.0] - 2026-08-09
+### [1.6.0] - 2026-08-10
 
 #### Added
 - Mercenary Melee: a seeded race mode. Enter a numeric seed and a boss count in the full-mode panel, press `Randomize`, then press `Reveal bosses` once every player is ready. The selection stays hidden between those two steps so nobody gains planning time by randomizing first.
