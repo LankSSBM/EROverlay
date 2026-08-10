@@ -79,6 +79,8 @@ pushd dist\Boss
 copy /y ..\..\build\bin\EROverlay.dll .
 IF NOT EXIST overlays mkdir overlays
 copy /y ..\..\build\bin\overlays\Boss.dll overlays\
+rem The bundled README lists injector.exe as one of the install methods.
+copy /y ..\..\build\bin\injector.exe .
 copy /y ..\..\src\boss\README.md .
 copy /y ..\..\LICENSE .
 IF NOT EXIST configs mkdir configs
